@@ -1,0 +1,2 @@
+# Python 3.10+ with sqlite3 and FTS5. UTC uses the standard library.
+tzdata; sys_platform == "win32"

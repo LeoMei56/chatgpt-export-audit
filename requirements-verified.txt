@@ -1,0 +1,4 @@
+# CPython 3.12 | macOS arm64 and Windows x64 | binary wheels only
+--require-hashes
+--only-binary=:all:
+tzdata==2026.6 ; sys_platform == "win32" --hash=sha256:0a10eec6e13ef16b627fabed9a5f2ba61a62b1c67f327305f4e7e412a70b4aec

@@ -1,0 +1,16 @@
+# Ignore everything except the files explicitly listed below.
+*
+!/.gitattributes
+!/.gitignore
+!/LICENSE
+!/README.md
+!/SHA256SUMS
+!/build_chatgpt_archive.py
+!/check.py
+!/check_reuse.py
+!/final_validate_archive.py
+!/make_archive_qa_notebook.py
+!/query_kb_candidates.py
+!/requirements-verified.txt
+!/requirements.txt
+!/search_history.py
